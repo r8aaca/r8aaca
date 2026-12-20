@@ -1,4 +1,4 @@
-- 👋 Hi, I’m Zhongcai Zhou
+
 - 👀 I’m interested in ML
 - 🌱 I’m currently learning Matter
 - 💞️ I’m looking to collaborate on Smart Home
